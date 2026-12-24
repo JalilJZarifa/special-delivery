@@ -157,7 +157,6 @@ p{text-wrap:pretty}
 .what{position:absolute;left:6.600cqw;top:29cqw;font:800 6.600cqw/1.100 Karla,system-ui,sans-serif}
 .from{position:absolute;right:6cqw;top:28.200cqw;padding:1.400cqw 3.400cqw;border-radius:99px;background:#a30f26;color:#fff;font:800 4.700cqw/1.200 Karla,system-ui,sans-serif}
 .gc .pic{position:absolute;left:6cqw;right:6cqw;bottom:3.600cqw;width:88cqw;height:15.500cqw}
-.gc .code{position:absolute;left:6.600cqw;top:37.200cqw;font:700 4.700cqw/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.02em}
 .ctrl{position:relative;display:grid;justify-items:center;gap:14px;width:min(100%,520px);padding-top:14px}
 #cap{min-height:2.900em;font-weight:600;font-size:18px;display:grid;align-items:center}
 </style>
@@ -181,10 +180,7 @@ p{text-wrap:pretty}
 .parts svg{display:block;width:100%;height:46px;margin-bottom:8px}
 .parts b{display:block;font:400 28px/1 Limelight,Georgia,serif;margin-bottom:4px}
 .cards{margin:22px 0 0;padding:0;list-style:none}
-.cards li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;padding:12px 0;border-top:2px solid rgba(42,10,16,.18)}
-.cards b{font-size:18px}.cards span{grid-column:1;font-size:16px;overflow-wrap:anywhere}
-.cards .mono{font:700 17px/1.300 ui-monospace,Menlo,Consolas,monospace}
-.cards button{grid-column:2;grid-row:1/3;min-height:44px;padding:8px 16px;border:3px solid #111;border-radius:10px;background:#fff;color:#111;font:800 16px Karla,system-ui,sans-serif;cursor:pointer}
+.cards li{padding:13px 0;border-top:2px solid rgba(42,10,16,.18);font-weight:800;font-size:19px}
 .acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}.acts .btn{flex:1 1 180px}
 #bits{position:absolute;inset:0;width:100%;height:100%;z-index:7;pointer-events:none}
 #mute{position:absolute;right:10px;top:10px;z-index:8;min-height:44px;padding:6px 14px;border:2px solid var(--cream);border-radius:99px;background:rgba(35,4,10,.7);color:var(--cream);font:700 15px Karla,system-ui,sans-serif;cursor:pointer}
@@ -205,7 +201,7 @@ p{text-wrap:pretty}
 
 <script>
 {
-const SEALED = {"salt": "hjkxxLS36bevm9UrSh4UuQ==", "iv": "46s8tKVmYjHgzKPE", "rounds": 300000, "data": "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"};
+const SEALED = {"salt": "MMlYUpWo89SXb6bQ8dK6yg==", "iv": "uaBl4l+3vYhFs1/p", "rounds": 300000, "data": "UQCW9OJ4bwMf3Qv1zBN/4Ug4smnbjVVICHw5JJ7juDvequdNDt9OJ8KahB4xwn9WhtZmICiNb71SJ20E5xgP5pfF3TDf4zBl+Yp5/oW+KC5PWdiOfaDBR+SdiofBZL9KEwTNrcN1Jw/ssz+B3zF09U8pARbB/rH9hOYtWF/VPeDRsd/Nqwa//3i7AkHwvP6M/WRK8IcFYh8hjuaqe9hiYP1aUtk+BF47lpdHbQAAwI6OwQ/El4rYRgmqoDCxUdwhNYzV/6UVY6wGpJXlnbh4nYbK6o27KAaUu1Da4bufyaEJMwihKu/TsRYVehCDdjVbiyDuNWGn7mAAAhAMD4ZuLF6FKu0Caj+MpAG6nUnml7QXoaacubB+lH5DfmMWc3pfONHim6a+X+pjsbZV8MbPM7rZdUr8WrmspXB0KZlmX92uPZMMHbZCrjSn6dVBL9XaTVp393apZIQOqSPSzMMuWtNz8uzbg4aQ7qZb1S6r+7CJVHgxqRoYZKgk2SHuawhvkPOgfgTAIej4oXnm+etGmp+PtiqJUjRSB/mxbUewNjw+zCOOS/vgqdSRkfZ9wMkQUuVhzGefV0DaFQcTvbTMdQMFC+VRJIiYQfnfJxBTEXvSqBvmseV02OnvwSz4pz+oiwLpeJL1t8+R+cOQinhmkE8d/fz1jWShQWo+ASZ+qKT2Ujc7B9rhRu/Yvkj/Xvm+FVMNvoTfpBKOZ1VFAzYPZgquxCRJCWEw7KSWRNYIhYETeaYwaKaukG5UkBQdi2ue2AV/Cc0v/tlTPXLDfUUjOZoBMQJ1Pld+KT/OOhxO7YVgLOPV20hRij0W5doY7XD5nijT9CrnCKjp7RPdpFjveJNypdJCbOWeTtHJazBLuLg/wMcEJgTgypPAq9lVD6IUa8LnilFnfb4qzT05Ru2IogG9uPFC7z5mTI9OZGZxui97c62SVfyQGcgyR2Hugt0gKwZtXCCz7Gf3nGTeUsiaiBq7/+XuNJIcw5qVLU+tG1qZlWiaRJfmQJeK2Z0wRnKCpapSdwfhMBbxj0VayqleATZx8ec5UB/ouOBg1y+sL38RMBdI2Syrw8xCT2eN615k3mw9ckG9xLKQAnhwM6LroHl73UDEzMH3TKbmgRSeD819qzAJ9nJaKAHO/ECI6WS1HFE41LDmFeb7PT2wr7Ifsu+4xQ9W+JRKcFNgr7xanVTQTNmHRg8lzundYKjSSa4R4ifDxSw5LnTcpSAIV9yhnEY79ODvfIMMklHo/ipcnOz+1zr3XJSbg949v2x1SPw/CgggKEUd42fnoPMMZDarysR+2txHjGIOTYXFSk6Tp1Y8KzRKgKLcGzlfdGShOrISlQ/JQ33vEn/ACSS5V3sA+1vCZCIZv9rpUq3Qx4PgcvPGgtQtVAAizujlmC9WJPKMNwllyaHySuclsYQpzdvO3/r7V1imdt24xjdimE8AyHkwxm0gxGz/f8gUqOJTRwh7G3T7ZCWyZJpT5xnEKqP9VAz/w3IDc3JizO8Xqv8ABLW3KrmmKOuxik4EG46tYpkxhztsRDbBMeQQZZ7+TMx4muen/S+AWLPqDH2gruGOQspM7oCkKs2RuC2qaKGdeZPRkOmiH1wREsuNp1Si68s9ZZx+hJVeJKWy/dJuaTcAWrD+fJgciRHlpOqV/kQ6PTc7cRMGGiNQYoqX57kZcCMlwfRNBg/YwHECLQ1jsJysfrtUPMv8dO3PdqqpPJJxKg0f3EQCFNN2TTJCBe6QUVYABGC1TExv4RdMTmld3ZGiSK4EnRg9Q2YFoVwmdgpZvMsDXAaLIMIw4jwmteaMHZreWlfrGIZS3FovOU98M5wnMShmrXtI0V2pcifqSvUdCPdib2GJ6SnKPoY/H4A/e3q79vPr47k2LqEr4wOHXIFrzSPY+F4OePsXDEfK1ewf5FZVBxjaJldegjUlQFNBmsBa1gAUVZ0a8qoZmDQ17uV7lU4fpHoxCN3ouQ10AbOywEMUvE78HU7t9cf3xBgNy6IPKqym7nkG/HmUFoognSrb9NAPn5Hj95DJkTeccaoK1xFF8U4Cd7+SgA0NmmtKWTf02/gZfpXFq8uEEMTvpgbTMQZ0tIwOwXxYJZ+C2gDWP3YM2BCIap5Ke3BKnIbLGDYhgKCyzGIw3SESe3wAB3XskIujvpQx3jeHvP4ay+8N299yHyA1wb83S+v6m56jy44r+IFZpowFGFuUaaE6kVEh0mzJGSrEGRMNiyzAslO/oiivPCTS+ONDKzCFbsIQWAFWKcdobJGnqwObOGujfqP705gIEqOniA8UkkvxoKaF8T4ln5uwVRuN7AHTQgRJq2sOKkmYQuvBiwpngqHYSOy26pT5Ktkxo+GP5iNlfXQt1lNbEwOHMSoCV+xeW9H0F9clpTVhDKBmtsF58tGlmpf/5CjbWgKibz8HKUwA3JEc2z+PfpGGBpBKcrsUlIqWpFpDY3bMPDlALZyI2Ule0zJ38iyz/d2GonsDWvAD1FU8SG+/V6SpdJGU1nVPgTwbHW1nea+wzjw="};
 const $ = id => document.getElementById(id), house = $('house');
 const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const wait = ms => new Promise(r => setTimeout(r, calm ? Math.min(ms, 250) : ms));
@@ -286,9 +282,9 @@ const pic = `<svg class="pic" viewBox="0 0 300 52" aria-hidden="true"><g fill="n
  <g transform="translate(2 3)">${flat}</g><path d="M92 28H112M106 21L113 28L106 35"/><g transform="translate(128 2) scale(.95)">${hex}</g><path d="M194 28H214M208 21L215 28L208 35"/><g transform="translate(224 3)">${chair}</g></g></svg>`;
 function giftcard(g){
   const el = document.createElement('div'); el.className = 'gc';
-  el.innerHTML = `<div><b class="amt"></b><span class="what"></span><span class="from"></span><span class="code"></span>${pic}</div>`;
+  el.innerHTML = `<div><b class="amt"></b><span class="what"></span><span class="from"></span>${pic}</div>`;
   el.querySelector('.amt').textContent = g.amount; el.querySelector('.what').textContent = g.what; el.querySelector('.from').textContent = 'From ' + g.from;
-  el.querySelector('.code').textContent = g.code || ''; return el;
+  return el;
 }
 
 /* ---- the show ---- */
@@ -298,12 +294,7 @@ function fill(){
   const art = {card:'<rect x="12" y="6" width="56" height="36" rx="5"/><path d="M12 17H68M20 31H40"/>', screw:'<path d="M26 8H54M31 8L36 18H44L49 8M36 18V36L40 44L44 36V18M35 23L45 27M35 30L45 34"/>', none:'<path d="M22 4H50L60 14V44H22ZM50 4V14H60M30 24H52M30 32H46"/><path d="M12 46L70 2" stroke="#a30f26" stroke-width="5"/>'};
   $('parts').innerHTML = show.end.parts.map(p => `<li><svg viewBox="0 0 80 48" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" aria-hidden="true">${art[p.pic] || ''}</svg><b>${esc(p.n)}</b>${esc(p.t)}</li>`).join('');
   $('cards').replaceChildren(...show.gifts.map(g => {
-    const li = document.createElement('li'), b = document.createElement('b'), s = document.createElement('span');
-    b.textContent = `${g.amount} from ${g.from}`; s.textContent = g.code || g.collect; if (g.code) s.className = 'mono';
-    li.append(b, s);
-    if (g.code) { const c = document.createElement('button'); c.type = 'button'; c.textContent = 'Copy'; c.setAttribute('aria-label', 'Copy the code from ' + g.from);
-      c.addEventListener('click', async () => { try { await navigator.clipboard.writeText(g.code); c.textContent = 'Copied'; } catch (e) { c.textContent = 'Press and hold it'; } setTimeout(() => c.textContent = 'Copy', 2200); }); li.append(c); }
-    return li;
+    const li = document.createElement('li'); li.textContent = `${g.amount} from ${g.from}`; return li;
   }));
 }
 function stage(){
